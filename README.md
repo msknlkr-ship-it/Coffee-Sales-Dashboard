@@ -3,8 +3,7 @@ Interactive Excel dashboard analysing coffee sales by coffee type, country and t
 # Coffee Sales Dashboard
 
 An interactive Excel dashboard analysing 1,000 coffee order lines (January 2019 to August 2022).
-
-![Dashboard](dashboard.png)
+<img width="1440" height="900" alt="Screenshot 2026-12-26 at 10 49 14 PM" src="https://github.com/user-attachments/assets/e3927c65-4084-469f-9bcd-e395920f3a65" />
 
 ## How to use it
 1. Click Coffee_Sales_Dashboard.xlsx above.
